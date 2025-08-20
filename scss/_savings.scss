@@ -1,0 +1,123 @@
+@use './variables'as *;
+@use './fluid-utils' as *;
+
+
+.savings {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.savings__image {
+  position: relative;
+  max-width: fv(373, 713);
+  max-height: fv(389, 835);
+  display: inline-block;
+
+}
+
+.savings__play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  max-width: fv(50, 120);
+  max-height: fv(50, 120);
+  transition: transform 0.3s ease, filter 0.3s ease;
+
+  &:hover {
+    transform: translate(-50%, -50%) scale(1.12);
+    filter: drop-shadow(0 0 8px #1caef9);
+  }
+
+  &:active {
+    transform: translate(-50%, -50%) scale(0.95);
+  }
+}
+
+.savings__content {
+  max-width: fv(250, 487);
+}
+
+.savings__title {
+  font-family: $gm;
+  font-size: $adt-fs74;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: -1.48px;
+  margin: 0 0 fv(40, 90);
+
+  & span {
+    color: $acccent-color;
+  }
+}
+
+
+
+.savings__text {
+  
+  margin: 0 0 fv(40, 90);
+  max-width: fv(235, 467);
+  display: flex;
+  flex-direction: column;
+  gap: fv(15, 30);
+
+  & p {
+    font-family: $gl;
+    font-size: $adt-fs20;
+    line-height: 160%;
+  }
+}
+
+@media (max-width: 576px) {
+  .savings {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .savings__title {
+    margin: 0 30px 0px;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    max-width: 237px;
+    order: -3;
+  }
+
+  .savings__content {
+    max-width: 100%;
+    display: contents;
+  }
+
+  .savings__image {
+    position: relative;
+    max-width: 100%;
+    max-height: 230px;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 30px;
+    order: -2;
+  }
+
+  .savings__text {
+    margin: 0 30px;
+    max-width: 100%;
+    
+
+    & p {
+      font-size: 16px;
+    line-height: 160%;
+    }
+  }
+
+  .savings__content .primary__btn {
+    padding: 19px 10px;
+  }
+}

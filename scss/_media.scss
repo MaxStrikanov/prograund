@@ -1,0 +1,190 @@
+
+@media (max-width: 576px) {
+    body {
+        padding: 0;
+        margin: 0;
+    }
+
+    .section__light {
+        margin: 0 0 10px;
+        padding: 25px 0px;
+    }
+
+    .section__light:nth-child(1) {
+        padding: 25px 30px;
+    }
+
+
+    .header span {
+        display: none;
+    }
+
+    .header__logo {
+        max-width: 50px;
+        max-height: 36px;
+    }
+
+    .header__btn {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%;
+        padding: 5px 15px 8px;
+        border-radius: 30px;
+    }
+
+    
+
+    .primary__btn {
+        width: calc(100% - 60px);
+        margin: 0 auto;
+        font-size: 14px;
+        padding: 19px 35px 22px;
+        border-radius: 50px;
+    }
+
+    .btn__wrapper span {
+        font-size: 14px;
+        line-height: 130%;
+    }
+
+    .modal-content {
+        max-width: 100%;
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+        padding: 25px 30px 0;
+        display: block;
+    }
+
+    .modal-form__title {
+        font-size: 24px;
+        letter-spacing: 0;
+        line-height: 130%;
+        max-width: 200px;
+    }
+
+    span.close {
+        position: absolute;
+        top: 25px;
+        right: 30px;
+        width: 17px;
+        height: 17px;
+    }
+
+    .modal-form__text {
+        margin: 15px 0 40px;
+        font-size: 16px;
+        line-height: 160%;
+        max-width: 225px;
+    }
+
+    .modal-form__form {
+        max-width: 100%;
+        gap: 20px;
+    }
+
+    .modal-form__form .primary__btn {
+        width: 100%;
+        margin: 0 auto;
+        font-size: 14px;
+        padding: 19px 30px;
+        border-radius: 50px;
+    }
+
+    .modal-form__note {
+        font-size: 14px;
+        line-height: 160%;
+        text-align: center;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .modal-form__image {
+        width: 100%;
+        height: 390px;
+        position: static;
+        bottom: 0;
+        right: auto;
+    }
+
+    .projects__title {
+        font-size: 30px;
+        letter-spacing: 0;
+        line-height: 120%;
+        margin: 0 0 0 30px;
+    }
+
+    .project-slide {
+        display: grid;
+        grid-template-columns: 360px;
+        gap: 40px;
+    }
+
+    .project-info {
+        margin: 40px 0 0;
+        width: 100%;
+        font-family: "Gramatika-Light";
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .project-info__row {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    td.project-info__label {
+        max-width: 75px;
+        width: 100%;
+    }
+
+    td.project-info__value {
+        max-width: 205px;
+
+    }
+
+    .project-info__row {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .project-slide__title {
+        font-size: 16px;
+        line-height: 160%;
+        margin: 0;
+    }
+
+    .project-slide__info {
+        padding: 0 30px;
+    }
+
+    .project-slide__info .primary__btn {
+        width: calc(100% - 0px);
+        margin: 40px auto 0;
+    }
+
+    .projects__thumbnail {
+        width: 80px !important;
+        height: 53px;
+    }
+
+    swiper-container.projects__thumbnails {
+        margin: 40px 0 20px 30px;
+    }
+
+    .stage-solution__description {
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        max-width: clamp(286px, 286px + (572 - 286) * (100vw - 768px) / (1920 - 768), 572px);
+    }
+
+
+
+}

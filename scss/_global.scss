@@ -1,0 +1,15 @@
+@use './variables' as *;
+@use  './fluid-utils' as *;
+
+body {
+  font-family: $gm;
+  background-color: $base-color;
+  transition: all .3s;
+  padding: 0  #{fluid-value(10, 50)} #{fluid-value(10, 50)} ;
+  color: $text-color;
+
+}
+
+a {
+  text-decoration: none;
+}

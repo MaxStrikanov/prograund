@@ -1,0 +1,115 @@
+@use './variables'as *;
+@use './_fluid-utils' as *;
+
+.inst {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: #{fluid-value(30, 90)};
+}
+
+.inst__title {
+  font-family: $gm;
+  font-size: $adt-fs74;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: -1.48px;
+  text-align: center;
+  max-width: #{fluid-value(531, 1184)};
+}
+
+.inst span {
+  color: $acccent-color;
+}
+
+
+.inst-card__img {
+  max-width: #{fluid-value(202, 406)};
+  max-height: #{fluid-value(202, 406)};
+  border-radius: #{fluid-value(15, 30)};
+  background-color: #F6F8FA;
+  overflow: hidden;
+}
+
+.inst-card__img img {
+  max-height: 100%;
+  height: 100%;
+}
+
+.inst__list {
+  display: flex;
+  align-items: flex-start;
+  gap: #{fluid-value(31, 51)};
+  width: 100%;
+}
+
+.inst-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.inst-card__title {
+  font-family: $gm;
+  font-size: $adt-fs20;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+
+  width: 100%;
+  margin: #{fluid-value(20, 40)} 0 10px;
+}
+
+.inst-card__desc {
+  font-family: Gramatika-Light;
+  font-size: $adt-fs16;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  max-width: #{fluid-value(170, 347)};
+}
+
+@media (max-width: 576px) {
+  .inst {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+.inst__title {
+    text-align: left;
+    font-size: 30px;
+    line-height: 120%;
+    max-width: 290px;
+    margin: 0 30px;
+}
+.inst__list {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+}
+.inst-card__img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 30px;
+    background-color: #F6F8FA;
+    overflow: hidden;
+}
+.inst-card__title {
+    margin: 30px 0 15px;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    max-width: 240px;
+}
+.inst-card__desc {  
+    font-size: 16px;
+    line-height: 150%;
+    max-width: 300px;
+}
+}

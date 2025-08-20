@@ -1,0 +1,306 @@
+@use './variables'as *;
+@use './fluid-utils' as *;
+
+.container {
+  /*width: min(100% - 300px, 1320px);*/
+  width: 100%;
+  margin-inline: auto;
+  position: relative;
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+* {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.section {
+
+  &__light {
+    background-color: $white;
+    padding: #{fluid-value(35, 90)} #{fluid-value(40, 250)} #{fluid-value(40, 100)};
+    border-radius: $br60;
+    margin: 2.6042vw 0 0;
+  }
+
+  &__title {
+    font-family: $gm;
+    font-size: $adt-fs74;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+    letter-spacing: -1.48px;
+    text-align: center;
+
+    & span {
+      color: $acccent-color;
+    }
+  }
+
+  &__subtitle {
+    color: $acccent-color;
+    font-family: $gm;
+    font-size: $adt-fs20;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%;
+    background: $acccent-bg;
+    display: inline-flex;
+    padding: clamp(4px, 0.5208vw, 10px) $adt-fs20 clamp(5px, 0.625vw, 12px) $adt-fs20;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(4px, 0.5208vw, 10px);
+  }
+
+  &__text {
+    font-family: $gl;
+    font-size: $adt-fs20;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%;
+  }
+
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 fv(0, 50) 0 0;
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+
+  &__logo {
+    max-width: clamp(35px, 4.17vw, 80px);
+    max-height: clamp(20px, 2.9688vw, 57px);
+  }
+
+  &__btn {
+    padding: fv(5,15) fv(10,20) fv(5,16);
+    border-radius: $br30;
+    background: $text-color;
+    color: #fff;
+    font-family: $gr;
+    font-size: $adt-fs16;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%;
+    outline: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  span {
+    font-family: $gl;
+    font-size: $adt-fs16;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+    max-width: 7.03vw;
+    color: $text-color;
+    max-width: #{fluid-value(99, 210)};
+  }
+}
+
+
+.primary__btn {
+  display: inline-flex;
+  padding: clamp(8px, 1.1458vw, 22px) clamp(15px, 1.8229vw, 35px);
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: #{fluid-value(20, 50)};
+  background: $acccent-color;
+  border: none;
+  outline: none;
+  color: $base-color;
+  cursor: pointer;
+  font-family: $gm;
+  font-size: $adt-fs16;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+  transition: all .3s;
+
+  &:hover {
+  
+    transition: all .3s;
+  }
+}
+
+.secondary__btn {
+  display: inline-flex;
+  padding: clamp(8px, 1.1458vw, 22px) clamp(15px, 1.8229vw, 35px);
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: #{fluid-value(20, 50)};
+  background: $acccent-bg;
+  border: none;
+  outline: none;
+  color: $acccent-color;
+  cursor: pointer;
+  font-family: $gm;
+  font-size: $adt-fs16;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+  transition: all .3s;
+
+  &:hover {
+    background: $acccent-color;
+    color: $acccent-bg;
+    transition: all .3s;
+  }
+}
+
+
+.modal__btn {
+  color: #fff;
+  font-family: 'Gramatika', Arial, sans-serif;
+  font-weight: 500;
+  font-size: clamp(8px, 0.83vw, 16px);
+  line-height: 160%;
+  display: inline-flex;
+  padding: 0.57vw 1.04vw;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 1.56vw;
+  background: #23282d;
+}
+
+
+/******************************/
+
+
+/*************Страница спасибо****************/
+
+.thanks {
+  display: flex;
+  flex-direction: column;
+  gap: #{fluid-value(50, 120)};
+  margin: #{fluid-value(40, 90)} 0 0;
+}
+
+.thanks__title {
+  font-family: $gm;
+  font-size: $adt-fs74;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: -1.48px;
+  max-width: #{fluid-value(187, 418)};
+}
+
+.thanks__text {
+  font-family: $gl;
+  font-size: $adt-fs20;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+  max-width: #{fluid-value(232, 418)};
+}
+
+.thanks_img {
+  position: absolute;
+  bottom: #{fluid-value(-100, -40, 1920, 768)};
+  right:#{fluid-value(142, 370)};
+  max-width: #{fluid-value(222, 489)};
+  max-height: #{fluid-value(308, 714)};
+  ;
+
+}
+
+
+.section__light {
+  position: relative;
+}
+
+
+
+.socials {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.socials__content {
+  display: flex;
+  flex-direction: column;
+  gap: #{fluid-value(50, 120)};
+}
+
+.socials__title {
+  font-family: $gm;
+  font-size: $adt-fs74;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: -1.48px;
+  max-width: #{fluid-value(266, 593)};
+}
+
+.socials__description {
+  font-family: $gl;
+  font-size: $adt-fs20;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+
+}
+
+.socials__icons {
+  display: flex;
+  align-items: end;
+  gap: #{fluid-value(20, 60)};
+}
+
+
+.profile-card__image {
+  max-width: #{fluid-value(251,479)};
+  max-height: #{fluid-value(236, 574)};
+
+}
+
+.socials__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: #{fluid-value(50, 120)} 0 0;
+  font-family: $gl;
+  font-size: $adt-fs20;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 130%;
+}
+
+.socials__legal {
+  display: flex;
+  align-items: center;
+  gap: #{fluid-value(10, 30)};
+}
+
+.socials__contacts {
+  display: flex;
+  align-items: center;
+  gap: #{fluid-value(10, 30)};
+}
+
+.socials__phone {
+  color: $text-color;
+}
+
+.socials__email {
+  color: $text-color;
+}
+
